@@ -1,0 +1,400 @@
+{
+  ".": {
+    "root": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "name": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "tags": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "tags.npm:private": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.0": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.1": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.2": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.targetGroups.NPM Scripts.3": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.description": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageName": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.packageVersion": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "metadata.js.isInPackageManagerWorkspaces": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:c.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:s.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-dev.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.executor": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.options": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.metadata": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.options.script": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.metadata.scriptContent": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "targets.test:vite-watch-deps.metadata.runCommand": [
+      "package.json",
+      "nx/core/package-json"
+    ],
+    "$schema": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build-watch": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build-watch.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build-watch.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build-watch.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build-watch.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-a": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-a.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-a.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-a.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-b": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-b.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-b.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-b.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-b.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-c": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-c.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-c.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-c.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.task-c.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev-server": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev-server.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev-server.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev-server.continuous": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.dev-server.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.ci-tests": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.ci-tests.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.ci-tests.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.ci-tests.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.ci-tests.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.setup-s2s-environment": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.setup-s2s-environment.continuous": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.setup-s2s-environment.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.setup-s2s-environment.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.setup-s2s-environment.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.s2s-tests": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.s2s-tests.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.s2s-tests.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.s2s-tests.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.s2s-tests.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.build.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-like-tests": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-like-tests.executor": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-like-tests.options": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-like-tests.dependsOn": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.e2e-like-tests.options.command": [
+      "project.json",
+      "nx/core/project-json"
+    ],
+    "targets.serve.parallelism": [
+      "nx.json",
+      "nx/target-defaults"
+    ]
+  }
+}

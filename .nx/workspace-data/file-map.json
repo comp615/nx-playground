@@ -1,0 +1,241 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.3.3",
+  "pathMappings": {},
+  "nxJsonPlugins": [
+    {
+      "name": "./plugins/stats-plugin.js"
+    },
+    {
+      "name": "@nx/js/typescript",
+      "options": {
+        "build": true
+      }
+    },
+    {
+      "name": "@nx/vite/plugin"
+    }
+  ],
+  "fileMap": {
+    "projectFileMap": {
+      "utils": [
+        {
+          "file": "packages/utils/dist/index.d.ts",
+          "hash": "5970938920758981382"
+        },
+        {
+          "file": "packages/utils/dist/index.js",
+          "hash": "5663785538566338970"
+        },
+        {
+          "file": "packages/utils/package.json",
+          "hash": "10392930148375450668"
+        },
+        {
+          "file": "packages/utils/project.json",
+          "hash": "17810748605856363730"
+        },
+        {
+          "file": "packages/utils/src/index.d.ts",
+          "hash": "5970938920758981382"
+        },
+        {
+          "file": "packages/utils/src/index.js",
+          "hash": "5663785538566338970"
+        },
+        {
+          "file": "packages/utils/src/index.ts",
+          "hash": "5360619357627973318"
+        },
+        {
+          "file": "packages/utils/tsconfig.json",
+          "hash": "14844655965359522838"
+        },
+        {
+          "file": "packages/utils/tsconfig.lib.json",
+          "hash": "8647908098352643714"
+        },
+        {
+          "file": "packages/utils/tsconfig.lib.tsbuildinfo",
+          "hash": "4907354470170717927"
+        }
+      ],
+      "core": [
+        {
+          "file": "packages/core/dist/index.d.ts",
+          "hash": "14448106826227534919"
+        },
+        {
+          "file": "packages/core/dist/index.js",
+          "hash": "6974812943050291081",
+          "deps": [
+            "utils"
+          ]
+        },
+        {
+          "file": "packages/core/package.json",
+          "hash": "11108895391797271803",
+          "deps": [
+            "utils"
+          ]
+        },
+        {
+          "file": "packages/core/project.json",
+          "hash": "2106715270778112423"
+        },
+        {
+          "file": "packages/core/src/index.ts",
+          "hash": "13530997724829730914",
+          "deps": [
+            "utils"
+          ]
+        },
+        {
+          "file": "packages/core/tsconfig.json",
+          "hash": "14844655965359522838"
+        },
+        {
+          "file": "packages/core/tsconfig.lib.json",
+          "hash": "8647908098352643714"
+        },
+        {
+          "file": "packages/core/tsconfig.lib.tsbuildinfo",
+          "hash": "4907354470170717927"
+        }
+      ],
+      "vite-app": [
+        {
+          "file": "packages/vite-app/dist/assets/index-BtA-mpkZ.js",
+          "hash": "15741822193590392145"
+        },
+        {
+          "file": "packages/vite-app/dist/index.html",
+          "hash": "11375638982436012412"
+        },
+        {
+          "file": "packages/vite-app/index.html",
+          "hash": "2764409597847029975"
+        },
+        {
+          "file": "packages/vite-app/package.json",
+          "hash": "16155912581815631746",
+          "deps": [
+            "core",
+            "utils"
+          ]
+        },
+        {
+          "file": "packages/vite-app/project.json",
+          "hash": "4027349383263481276"
+        },
+        {
+          "file": "packages/vite-app/src/main.ts",
+          "hash": "536761805639230253",
+          "deps": [
+            "utils",
+            "core"
+          ]
+        },
+        {
+          "file": "packages/vite-app/tsconfig.json",
+          "hash": "14844655965359522838"
+        },
+        {
+          "file": "packages/vite-app/vite.config.ts",
+          "hash": "7241436352214561627",
+          "deps": [
+            "npm:vite"
+          ]
+        }
+      ],
+      "app": [
+        {
+          "file": "HANDOFF.md",
+          "hash": "1798236478874120250"
+        },
+        {
+          "file": "PR_DESCRIPTION.md",
+          "hash": "8094655775689513201"
+        },
+        {
+          "file": "README.md",
+          "hash": "16607073896488274535"
+        },
+        {
+          "file": "nx.json",
+          "hash": "14541159345946373663"
+        },
+        {
+          "file": "package.json",
+          "hash": "15194747361050374259"
+        },
+        {
+          "file": "plugins/stats-plugin.js",
+          "hash": "15386731762326091464"
+        },
+        {
+          "file": "pnpm-lock.yaml",
+          "hash": "9777913685715832914"
+        },
+        {
+          "file": "pnpm-workspace.yaml",
+          "hash": "15068071380531678201"
+        },
+        {
+          "file": "project.json",
+          "hash": "13130517206427452480"
+        },
+        {
+          "file": "repro-project.json",
+          "hash": "6881123953943833654"
+        },
+        {
+          "file": "src/setup-s2s-environment-spawn.ts",
+          "hash": "2038966565581301981"
+        },
+        {
+          "file": "src/setup-s2s-environment.ts",
+          "hash": "13301377022628465421"
+        },
+        {
+          "file": "task-stats.json",
+          "hash": "7412611053191513940"
+        },
+        {
+          "file": "test-basic-stats.sh",
+          "hash": "3222404866386670107"
+        },
+        {
+          "file": "test-continuous-stats.sh",
+          "hash": "14416785930353509674"
+        },
+        {
+          "file": "test-continuous-teardown.sh",
+          "hash": "18172110796619113254"
+        },
+        {
+          "file": "test-sigint-basic.sh",
+          "hash": "10724718757965110033"
+        },
+        {
+          "file": "test-sigint.sh",
+          "hash": "16325569611056967642"
+        },
+        {
+          "file": "test-vite-dev.sh",
+          "hash": "13543951069624349253"
+        },
+        {
+          "file": "test-vite-watch-deps.sh",
+          "hash": "9016177857661288089"
+        },
+        {
+          "file": "tsconfig.json",
+          "hash": "15940345023413501496"
+        }
+      ]
+    },
+    "nonProjectFiles": []
+  },
+  "externalNodesHash": "7869564145196720179"
+}

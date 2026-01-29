@@ -1,0 +1,42 @@
+{
+  "commandId": "5117739750700241379",
+  "argv": [
+    "/Users/ccroom/.nvm/versions/node/v22.9.0/bin/node",
+    "/Users/ccroom/Library/pnpm/global/5/.pnpm/nx@20.2.0/node_modules/nx/bin/nx.js",
+    "run",
+    "vite-app:serve"
+  ],
+  "startTime": 1769700873192,
+  "endTime": 1769700878261,
+  "durationMs": 5069,
+  "postTasksExecutionTime": 1769700878265,
+  "taskResults": {
+    "utils:build": {
+      "status": "local-cache",
+      "code": 0
+    },
+    "core:build": {
+      "status": "local-cache",
+      "code": 0
+    }
+  },
+  "summary": {
+    "totalTasks": 2,
+    "taskIds": [
+      "utils:build",
+      "core:build"
+    ],
+    "expectedTasks": [
+      "app:task-a",
+      "app:build-watch",
+      "app:serve"
+    ],
+    "presentTasks": [],
+    "missingTasks": [
+      "app:task-a",
+      "app:build-watch",
+      "app:serve"
+    ],
+    "allTasksRecorded": false
+  }
+}

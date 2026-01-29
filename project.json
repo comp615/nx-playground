@@ -1,0 +1,81 @@
+{
+  "name": "app",
+  "$schema": "./node_modules/nx/schemas/project-schema.json",
+  "targets": {
+    "serve": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node -e \"process.on('SIGTERM', () => { console.log('serve: received SIGTERM, exiting gracefully'); process.exit(0); }); setInterval(() => console.log('dev server running'), 1000)\""
+      },
+      "dependsOn": ["build-watch"]
+    },
+    "build-watch": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node -e \"setInterval(() => console.log('build watching'), 1000)\""
+      },
+      "dependsOn": ["task-a"]
+    },
+    "task-a": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'Running task-a' && sleep 0.5 && echo 'Task A done'"
+      }
+    },
+    "task-b": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'Running task-b' && sleep 0.5 && echo 'Task B done'"
+      },
+      "dependsOn": ["task-a"]
+    },
+    "task-c": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'Running task-c' && sleep 0.5 && echo 'Task C done'"
+      },
+      "dependsOn": ["task-b"]
+    },
+    "dev-server": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "node -e \"process.on('SIGTERM', () => { console.log('dev-server: received SIGTERM, exiting'); process.exit(0); }); process.on('SIGINT', () => { console.log('dev-server: received SIGINT, exiting'); process.exit(0); }); console.log('dev-server: started'); setInterval(() => console.log('dev-server: running'), 500)\""
+      },
+      "continuous": true
+    },
+    "ci-tests": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'CI tests starting...' && sleep 2 && echo 'CI tests completed successfully'"
+      },
+      "dependsOn": ["dev-server"]
+    },
+    "setup-s2s-environment": {
+      "continuous": true,
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsx ./src/setup-s2s-environment.ts"
+      }
+    },
+    "s2s-tests": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'S2S tests starting...' && sleep 2 && echo 'S2S tests completed'"
+      },
+      "dependsOn": ["setup-s2s-environment"]
+    },
+    "build": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'Building...' && sleep 1 && echo 'Build done'"
+      }
+    },
+    "e2e-like-tests": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo 'E2E tests starting...' && sleep 3 && echo 'E2E tests completed'"
+      },
+      "dependsOn": ["build", "setup-s2s-environment"]
+    }
+  }
+}

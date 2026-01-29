@@ -1,0 +1,26 @@
+Daemon process terminated and closed the connection
+
+Messages from the log:
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.100Z - Received raw message of length 32
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - [REQUEST]: Client Request for Project Graph Received
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [WATCHER]: .nx/workspace-data/d/daemon.log was modified
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [SYNC]: clearing sync generators cache due to file changes
+/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37
+                const watchedProjects = new Set((0, find_matching_projects_1.findMatchingProjects)(config.watchProjects, project_graph_incremental_recomputation_1.currentProjectGraph.nodes));
+                                                                                                                                                                                       ^
+
+TypeError: Cannot read properties of undefined (reading 'nodes')
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37:184
+    at Array.map (<anonymous>)
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:64
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/utils/promised-based-queue.js:19:27
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.9.0
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [FileWatcher] Starting reconnection for 1 callbacks
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+
+
+
+More information: /Users/ccroom/Development/nx-playground/.nx/workspace-data/d/daemon.log

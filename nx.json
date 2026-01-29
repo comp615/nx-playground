@@ -1,0 +1,21 @@
+{
+  "$schema": "./node_modules/nx/schemas/nx-schema.json",
+  "plugins": [
+    "./plugins/stats-plugin.js",
+    {
+      "plugin": "@nx/js/typescript",
+      "options": {
+        "build": true
+      }
+    },
+    "@nx/vite/plugin"
+  ],
+  "sync": {
+    "disabledTaskSyncGenerators": ["@nx/js:typescript-sync"]
+  },
+  "targetDefaults": {
+    "serve": {
+      "dependsOn": ["^build"]
+    }
+  }
+}

@@ -1,0 +1,114 @@
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:36.878Z - [Client] Starting new daemon server in background
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:36.880Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.072Z - New daemon starting from: /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/server.js
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.074Z - New daemon __dirname: /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.074Z - New daemon nxVersion: 0.0.0-pr-34226-169db3e
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.074Z - New daemon getInstalledNxVersion(): 0.0.0-pr-34226-169db3e
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.075Z - [Server] Starting outdated check interval (20ms)
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.076Z - Started listening on: /private/var/folders/_c/zdn599yn3fn8mtv2mxvlqvdr0000gn/T/a9b9b4f10aa31ecd96a3/d.sock
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.077Z - [WATCHER]: Subscribed to changes within: /Users/ccroom/Development/nx-playground (native)
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.077Z - [NX-CONSOLE]: Pulling latest Nx (latest) to check console status...
+Fetching nx...
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Client] Server available after 2702 attempts
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] Setting up socket listeners
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] listen() complete
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] Sending message type: REGISTER_FILE_WATCHER
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] Message sent
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Client] Server available after 2706 attempts
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [FileWatcher] Reconnected successfully
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Reconnect] Reconnection successful, re-establishing connection
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] Setting up socket listeners
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.079Z - [Messenger] listen() complete
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.081Z - [Client] Server available after 18 attempts
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.081Z - [Client] Daemon server started, pid=7096
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.081Z - [Messenger] Setting up socket listeners
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.082Z - [Messenger] listen() complete
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.082Z - [Messenger] Sending message type: REQUEST_PROJECT_GRAPH
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.083Z - Established a connection. Number of open connections: 1
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.083Z - [Messenger] Message sent
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.083Z - Established a connection. Number of open connections: 2
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Closed a connection. Number of open connections: 1
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Established a connection. Number of open connections: 2
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Received raw message of length 104
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Received json message of type REGISTER_FILE_WATCHER
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Established a connection. Number of open connections: 3
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.084Z - Closed a connection. Number of open connections: 2
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.085Z - Established a connection. Number of open connections: 3
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.085Z - Established a connection. Number of open connections: 4
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.085Z - Closed a connection. Number of open connections: 3
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.100Z - Received raw message of length 32
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - [REQUEST]: Client Request for Project Graph Received
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [WATCHER]: .nx/workspace-data/d/daemon.log was modified
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [SYNC]: clearing sync generators cache due to file changes
+/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37
+                const watchedProjects = new Set((0, find_matching_projects_1.findMatchingProjects)(config.watchProjects, project_graph_incremental_recomputation_1.currentProjectGraph.nodes));
+                                                                                                                                                                                       ^
+
+TypeError: Cannot read properties of undefined (reading 'nodes')
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37:184
+    at Array.map (<anonymous>)
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:64
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/utils/promised-based-queue.js:19:27
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.9.0
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [FileWatcher] Starting reconnection for 1 callbacks
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Reconnect] Connection error detected: Daemon process terminated and closed the connection
+
+Messages from the log:
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.100Z - Received raw message of length 32
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - Received json message of type REQUEST_PROJECT_GRAPH
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.101Z - [REQUEST]: Client Request for Project Graph Received
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [WATCHER]: .nx/workspace-data/d/daemon.log was modified
+[NX v0.0.0-pr-34226-169db3e Daemon Server] - 2026-01-29T15:16:37.136Z - [SYNC]: clearing sync generators cache due to file changes
+/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37
+                const watchedProjects = new Set((0, find_matching_projects_1.findMatchingProjects)(config.watchProjects, project_graph_incremental_recomputation_1.currentProjectGraph.nodes));
+                                                                                                                                                                                       ^
+
+TypeError: Cannot read properties of undefined (reading 'nodes')
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37:184
+    at Array.map (<anonymous>)
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:64
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/utils/promised-based-queue.js:19:27
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.9.0
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [FileWatcher] Starting reconnection for 1 callbacks
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+
+
+
+More information: /Users/ccroom/Development/nx-playground/.nx/workspace-data/d/daemon.log
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.141Z - [Reconnect] Connection error detected: Daemon process terminated and closed the connection
+
+Messages from the log:
+/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37
+                const watchedProjects = new Set((0, find_matching_projects_1.findMatchingProjects)(config.watchProjects, project_graph_incremental_recomputation_1.currentProjectGraph.nodes));
+                                                                                                                                                                                       ^
+
+TypeError: Cannot read properties of undefined (reading 'nodes')
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:37:184
+    at Array.map (<anonymous>)
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/daemon/server/file-watching/file-watcher-sockets.js:27:64
+    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@0.0.0-pr-34226-169db3e/node_modules/nx/src/utils/promised-based-queue.js:19:27
+    at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+
+Node.js v22.9.0
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [FileWatcher] Starting reconnection for 1 callbacks
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+
+
+
+More information: /Users/ccroom/Development/nx-playground/.nx/workspace-data/d/daemon.log
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.140Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+
+
+
+More information: /Users/ccroom/Development/nx-playground/.nx/workspace-data/d/daemon.log
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:16:37.141Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:17:49.629Z - [Client] Server not available after 6000 attempts
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:17:49.634Z - [Client] Server not available after 6000 attempts
+[NX v0.0.0-pr-34226-169db3e Daemon Client] - 2026-01-29T15:17:49.634Z - [FileWatcher] Failed to reconnect - server unavailable

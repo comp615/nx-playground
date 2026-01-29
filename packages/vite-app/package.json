@@ -1,0 +1,10 @@
+{
+  "name": "@playground/vite-app",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@playground/core": "workspace:*",
+    "@playground/utils": "workspace:*"
+  }
+}

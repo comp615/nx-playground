@@ -1,0 +1,32 @@
+{
+  "run": {
+    "command": "nx run vite-app:serve",
+    "startTime": "2026-01-29T15:34:33.314Z",
+    "endTime": "2026-01-29T15:34:38.253Z",
+    "inner": false
+  },
+  "tasks": [
+    {
+      "taskId": "utils:build",
+      "target": "build",
+      "projectName": "utils",
+      "hash": "15134625463010466946",
+      "startTime": "2026-01-29T15:34:33.353Z",
+      "endTime": "2026-01-29T15:34:33.355Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    },
+    {
+      "taskId": "core:build",
+      "target": "build",
+      "projectName": "core",
+      "hash": "1003126128007449898",
+      "startTime": "2026-01-29T15:34:33.355Z",
+      "endTime": "2026-01-29T15:34:33.357Z",
+      "params": "",
+      "cacheStatus": "local-cache-hit",
+      "status": 0
+    }
+  ]
+}
