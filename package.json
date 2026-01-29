@@ -1,14 +1,9 @@
 {
-  "name": "nx-continuous-tasks-repro",
+  "name": "nx-playground",
   "version": "0.0.0",
   "private": true,
-  "description": "Reproduction for Nx continuous tasks stats bug - where initiating continuous tasks are missing from post-run stats after Ctrl-C",
-  "scripts": {
-    "test:c": "bash test-continuous-stats.sh",
-    "test:s": "bash test-basic-stats.sh",
-    "test:vite-dev": "bash test-vite-dev.sh",
-    "test:vite-watch-deps": "bash test-vite-watch-deps.sh"
-  },
+  "description": "Nx monorepo with Vite packages for testing and experimentation",
+  "scripts": {},
   "devDependencies": {
     "@nx/js": "22.3.3",
     "@nx/vite": "22.3.3",

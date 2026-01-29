@@ -1,193 +1,24 @@
 {
   "nodes": {
-    "app": {
-      "name": "app",
+    "nx-playground": {
+      "name": "nx-playground",
       "type": "app",
       "data": {
         "root": ".",
-        "name": "app",
+        "name": "nx-playground",
         "tags": [
           "npm:private"
         ],
         "metadata": {
-          "targetGroups": {
-            "NPM Scripts": [
-              "test:c",
-              "test:s",
-              "test:vite-dev",
-              "test:vite-watch-deps"
-            ]
-          },
-          "description": "Reproduction for Nx continuous tasks stats bug - where initiating continuous tasks are missing from post-run stats after Ctrl-C",
+          "targetGroups": {},
+          "description": "Nx monorepo with Vite packages for testing and experimentation",
           "js": {
-            "packageName": "nx-continuous-tasks-repro",
+            "packageName": "nx-playground",
             "packageVersion": "0.0.0",
             "isInPackageManagerWorkspaces": false
           }
         },
-        "targets": {
-          "test:c": {
-            "executor": "nx:run-script",
-            "options": {
-              "script": "test:c"
-            },
-            "metadata": {
-              "scriptContent": "bash test-continuous-stats.sh",
-              "runCommand": "pnpm run test:c"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "test:s": {
-            "executor": "nx:run-script",
-            "options": {
-              "script": "test:s"
-            },
-            "metadata": {
-              "scriptContent": "bash test-basic-stats.sh",
-              "runCommand": "pnpm run test:s"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "test:vite-dev": {
-            "executor": "nx:run-script",
-            "options": {
-              "script": "test:vite-dev"
-            },
-            "metadata": {
-              "scriptContent": "bash test-vite-dev.sh",
-              "runCommand": "pnpm run test:vite-dev"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "test:vite-watch-deps": {
-            "executor": "nx:run-script",
-            "options": {
-              "script": "test:vite-watch-deps"
-            },
-            "metadata": {
-              "scriptContent": "bash test-vite-watch-deps.sh",
-              "runCommand": "pnpm run test:vite-watch-deps"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "serve": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "node -e \"process.on('SIGTERM', () => { console.log('serve: received SIGTERM, exiting gracefully'); process.exit(0); }); setInterval(() => console.log('dev server running'), 1000)\""
-            },
-            "dependsOn": [
-              "build-watch"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "build-watch": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "node -e \"setInterval(() => console.log('build watching'), 1000)\""
-            },
-            "dependsOn": [
-              "task-a"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "task-a": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'Running task-a' && sleep 0.5 && echo 'Task A done'"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "task-b": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'Running task-b' && sleep 0.5 && echo 'Task B done'"
-            },
-            "dependsOn": [
-              "task-a"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "task-c": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'Running task-c' && sleep 0.5 && echo 'Task C done'"
-            },
-            "dependsOn": [
-              "task-b"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "dev-server": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "node -e \"process.on('SIGTERM', () => { console.log('dev-server: received SIGTERM, exiting'); process.exit(0); }); process.on('SIGINT', () => { console.log('dev-server: received SIGINT, exiting'); process.exit(0); }); console.log('dev-server: started'); setInterval(() => console.log('dev-server: running'), 500)\""
-            },
-            "continuous": true,
-            "configurations": {},
-            "parallelism": true
-          },
-          "ci-tests": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'CI tests starting...' && sleep 2 && echo 'CI tests completed successfully'"
-            },
-            "dependsOn": [
-              "dev-server"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "setup-s2s-environment": {
-            "continuous": true,
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "tsx ./src/setup-s2s-environment.ts"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "s2s-tests": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'S2S tests starting...' && sleep 2 && echo 'S2S tests completed'"
-            },
-            "dependsOn": [
-              "setup-s2s-environment"
-            ],
-            "configurations": {},
-            "parallelism": true
-          },
-          "build": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'Building...' && sleep 1 && echo 'Build done'"
-            },
-            "configurations": {},
-            "parallelism": true
-          },
-          "e2e-like-tests": {
-            "executor": "nx:run-commands",
-            "options": {
-              "command": "echo 'E2E tests starting...' && sleep 3 && echo 'E2E tests completed'"
-            },
-            "dependsOn": [
-              "build",
-              "setup-s2s-environment"
-            ],
-            "configurations": {},
-            "parallelism": true
-          }
-        },
-        "$schema": "./node_modules/nx/schemas/project-schema.json",
+        "targets": {},
         "implicitDependencies": []
       }
     }
@@ -4065,14 +3896,33 @@
     }
   },
   "dependencies": {
-    "app": []
+    "nx-playground": []
   },
   "version": "6.0",
   "errors": [
+    {
+      "stack": " - project.json: Error: ENOENT: no such file or directory, open '/Users/ccroom/Development/nx-playground/project.json'\n    at readFileSync (node:fs:441:20)\n    at t.readFileSync (node:electron/js2c/node_init:2:11013)\n    at readJsonFile (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/utils/fileutils.js:27:48)\n    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/plugins/project-json/build-nodes/project-json.js:14:59\n    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/utils.js:10:33\n    at Array.map (<anonymous>)\n    at createNodesFromFiles (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/utils.js:8:35)\n    at exports.ProjectJsonProjectsPlugin.createNodesV2 (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/plugins/project-json/build-nodes/project-json.js:13:55)\n    at LoadedNxPlugin.createNodes (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/loaded-nx-plugin.js:25:62)\n    at LoadedNxPlugin.createNodes.<computed> (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/loaded-nx-plugin.js:39:34)",
+      "message": "An error occurred while processing files for the nx/core/project-json plugin\n.\n  - project.json: ENOENT: no such file or directory, open '/Users/ccroom/Development/nx-playground/project.json'",
+      "errors": [
+        [
+          "project.json",
+          {
+            "stack": "Error: ENOENT: no such file or directory, open '/Users/ccroom/Development/nx-playground/project.json'\n    at readFileSync (node:fs:441:20)\n    at t.readFileSync (node:electron/js2c/node_init:2:11013)\n    at readJsonFile (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/utils/fileutils.js:27:48)\n    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/plugins/project-json/build-nodes/project-json.js:14:59\n    at /Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/utils.js:10:33\n    at Array.map (<anonymous>)\n    at createNodesFromFiles (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/utils.js:8:35)\n    at exports.ProjectJsonProjectsPlugin.createNodesV2 (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/plugins/project-json/build-nodes/project-json.js:13:55)\n    at LoadedNxPlugin.createNodes (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/loaded-nx-plugin.js:25:62)\n    at LoadedNxPlugin.createNodes.<computed> (/Users/ccroom/Development/nx-playground/node_modules/.pnpm/nx@22.3.3_patch_hash=a76c9ae8d94711915967efb21156c1e5ca6abc6896ee7cdf0edd2f5af50cae8c/node_modules/nx/src/project-graph/plugins/loaded-nx-plugin.js:39:34)",
+            "message": "ENOENT: no such file or directory, open '/Users/ccroom/Development/nx-playground/project.json'",
+            "errno": -2,
+            "code": "ENOENT",
+            "syscall": "open",
+            "path": "/Users/ccroom/Development/nx-playground/project.json"
+          }
+        ]
+      ],
+      "partialResults": [],
+      "name": "AggregateCreateNodesError"
+    },
     {
       "pluginName": "nx/js/dependencies-and-lockfile",
       "name": "ProcessDependenciesError"
     }
   ],
-  "computedAt": 1769700889348
+  "computedAt": 1769701115945
 }
